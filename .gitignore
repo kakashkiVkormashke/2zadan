@@ -1,17 +1,33 @@
-# Gradle and build output
+# Gradle
 .gradle/
+build/
+app/build/
 **/build/
-local.properties
-.kotlin/
-captures/
-*.apk
-*.aab
 
-# IDE and local files
+# Android Studio
 .idea/
 *.iml
+*.iws
+*.ipr
+
+# Local files
+local.properties
+
+# Mac
 .DS_Store
+
+# Windows
 Thumbs.db
+
+# Other
+*.hprof
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.apk
+*.aab
 
 # Local secrets and signing keys
 .env
